@@ -1,0 +1,83 @@
+# Build directories
+/build/
+/.vs/
+/x64/
+/Debug/
+/Release/
+/bin/
+/obj/
+/out/
+
+# CMake generated
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/Makefile
+/compile_commands.json
+
+# Visual Studio/MSBuild
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.user
+*.opensdf
+*.sdf
+*.sqlite
+*.ncb
+*.psess
+*.vsp
+*.vspx
+*.tlog
+*.recipe
+*.lastbuildstate
+
+# Compiled objects and libraries
+*.obj
+*.o
+*.lo
+*.la
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.exp
+*.ilk
+*.pdb
+*.idb
+*.pch
+
+# Executables
+*.exe
+
+# Databases
+*.db
+*.sqlite3
+*.db-shm
+*.db-wal
+
+# Archives
+*.zip
+*.tar
+*.gz
+*.7z
+*.rar
+
+# Logs and temp
+*.log
+*.tmp
+*.cache
+
+# OS-specific
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editors/IDEs
+.vscode/
+.idea/
+
+# Downloaded dependencies
+/deps/
+
